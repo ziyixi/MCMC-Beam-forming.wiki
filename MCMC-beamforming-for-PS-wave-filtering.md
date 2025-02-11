@@ -6,13 +6,10 @@ This document provides a brief overview of the package. For technical details, p
 
 To install the package, simply run `poetry install`. It's advised to delete `poetry.lock` before installing for faster installation. You may need to reinstall `mpi4py` by first running `pip remove mpi4py`, and then reinstalling it with a system-recognized `mpicc` (see [link to reinstallation instructions](# Introduction
 
-This document provides a brief overview of the package. For technical details, please refer to [the last chapter of my PhD thesis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=boNM4acAAAAJ&sortby=pubdate&citation_for_view=boNM4acAAAAJ:5nxA0vEk-isC).
-
 # Installation
 
 To install the package, simply run `poetry install`. It's advised to delete `poetry.lock` before installing for faster installation. You may need to reinstall `mpi4py` by first running `pip remove mpi4py`, and then reinstalling it with a system-recognized `mpicc` (see [link to reinstallation instructions](# Introduction
 
-This document provides a brief overview of the package. For technical details, please refer to [the last chapter of my PhD thesis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=boNM4acAAAAJ&sortby=pubdate&citation_for_view=boNM4acAAAAJ:5nxA0vEk-isC).
 
 # Installation
 
